@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>CelinaProperty | Trusted Property Agent in Kuala Lumpur & Selangor</title>
+    <meta name="description" content="Work with Celina Koh, a trusted property agent with 12+ years of experience helping clients buy, sell, and rent properties across Kuala Lumpur and Selangor.">
+    <meta name="keywords" content="property agent Malaysia, property agent Kuala Lumpur, property agent Selangor, property for sale Kuala Lumpur, property for rent Kuala Lumpur, buy property Malaysia, rent property Malaysia, Celina Koh property agent, CelinaProperty">
+    
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://celinaproperty.com/">
+    <meta property="og:title" content="CelinaProperty | Trusted Property Agent in Kuala Lumpur & Selangor">
+    <meta property="og:description" content="12+ years of experience in luxury real estate. Find your dream home in KL & Selangor with Celina Koh.">
+    <meta property="og:image" content="assets/images/hero.jpg">
+
+    <!-- Schema.org Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateAgent",
+      "name": "CelinaProperty",
+      "image": "assets/images/celina.jpg",
+      "@id": "https://celinaproperty.com",
+      "url": "https://celinaproperty.com",
+      "telephone": "+60122281248",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kuala Lumpur",
+        "addressRegion": "KL",
+        "addressCountry": "MY"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 3.1390,
+        "longitude": 101.6869
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "sameAs": [
+        "https://www.facebook.com/celinaproperty",
+        "https://www.instagram.com/celinaproperty"
+      ]
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="#home">Celina<span>Property</span></a>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#properties">Properties</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-cta">
+                <a href="https://wa.me/60122281248" target="_blank" class="btn btn-nav-cta">WhatsApp Celina</a>
+            </div>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Video Background -->
+    <section id="home" class="hero">
+        <div class="video-container">
+            <video autoplay muted loop playsinline poster="assets/images/hero.jpg" class="hero-video">
+                <source src="assets/images/hero-video.mp4" type="video/mp4">
+                <!-- Fallback image is handled by poster and CSS background -->
+            </video>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="fade-in">Find Your Dream Property With Confidence</h1>
+                <p class="fade-in delay-1">Trusted by buyers, sellers & investors with 12+ years of experience in Kuala Lumpur & Selangor.</p>
+                <div class="hero-btns fade-in delay-2">
+                    <a href="#properties" class="btn btn-primary">View Properties</a>
+                    <a href="https://wa.me/60122281248" target="_blank" class="btn btn-secondary">WhatsApp Celina</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Section -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">What Are You Looking For?</h2>
+            <div class="category-grid">
+                <div class="category-card sale" onclick="scrollToTab('sale')">
+                    <div class="card-overlay"></div>
+                    <img src="assets/images/sale_card.jpg" alt="Luxury property for sale in Kuala Lumpur" loading="lazy">
+                    <div class="card-content">
+                        <h3>FOR SALE</h3>
+                    </div>
+                </div>
+                <div class="category-card rent" onclick="scrollToTab('rent')">
+                    <div class="card-overlay"></div>
+                    <img src="assets/images/rent_card.jpg" alt="Premium property for rent in Selangor" loading="lazy">
+                    <div class="card-content">
+                        <h3>FOR RENT</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Portfolio Section -->
+    <section id="properties" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Exclusive Property Listings</h2>
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="sale">For Sale</button>
+                <button class="tab-btn" data-tab="rent">For Rent</button>
+            </div>
+
+            <div class="property-grid" id="property-container">
+                <!-- Property cards will be injected by JavaScript with SEO-friendly content -->
+            </div>
+
+            <div class="load-more-container">
+                <button id="load-more" class="btn btn-primary">Load More Listings</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="assets/images/celina.jpg" alt="Celina Koh - Professional Property Agent in Malaysia" loading="lazy">
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title left">Meet Celina Koh</h2>
+                    <p>With over 12 years of experience in the real estate industry, <strong>Celina Koh</strong> has helped many clients secure the right homes, investments, and rental opportunities across <strong>Kuala Lumpur and Selangor</strong>. Her honesty, market knowledge, and professionalism make every transaction smooth and stress-free.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">12+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Properties Sold</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Choose Celina?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-award" aria-hidden="true"></i>
+                    <h3>12+ Years Experience</h3>
+                    <p>Deep industry knowledge to guide your property journey in Malaysia.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-handshake" aria-hidden="true"></i>
+                    <h3>Strong Negotiation</h3>
+                    <p>Getting you the best value for your investment in KL real estate.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                    <h3>Local Market Expert</h3>
+                    <p>Specialist in Kuala Lumpur and Selangor premium areas.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-bolt" aria-hidden="true"></i>
+                    <h3>Fast Response Service</h3>
+                    <p>Dedicated service with quick turnaround times for all enquiries.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-user-shield" aria-hidden="true"></i>
+                    <h3>Trusted By Clients</h3>
+                    <p>A track record of integrity and successful property deals.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-check-circle" aria-hidden="true"></i>
+                    <h3>Smooth Buy / Sell / Rent</h3>
+                    <p>Handling all the details for a stress-free property experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Client Testimonials</h2>
+            <div class="testimonial-carousel">
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"Celina helped us sell our property in Kuala Lumpur quickly and smoothly. Her expertise is unmatched."</p>
+                        <div class="client-info">
+                            <strong>- Mr. & Mrs. Tan</strong>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"Very professional and responsive. She understood exactly what we were looking for in a home in Selangor."</p>
+                        <div class="client-info">
+                            <strong>- Sarah Williams</strong>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"She found the perfect investment unit for us. The entire process was handled with great care."</p>
+                        <div class="client-info">
+                            <strong>- David Chen</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title left white">Get In Touch</h2>
+                    <p>Ready to find your dream property? Contact Celina today for a free consultation on buying, selling, or renting.</p>
+                    <div class="contact-methods">
+                        <a href="https://wa.me/60122281248" target="_blank" class="contact-btn whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp Celina</a>
+                        <a href="tel:+60122281248" class="contact-btn call"><i class="fas fa-phone"></i> Call Now</a>
+                        <a href="mailto:celina@celinaproperty.com" class="contact-btn email"><i class="fas fa-envelope"></i> Email Us</a>
+                        <a href="#" class="contact-btn iproperty"><i class="fas fa-external-link-alt"></i> iProperty Profile</a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="lead-form">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required aria-label="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Phone Number" required aria-label="Phone Number">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Email Address" required aria-label="Email Address">
+                        </div>
+                        <div class="form-group">
+                            <select name="interest" required aria-label="Interest">
+                                <option value="" disabled selected>Looking to Buy / Sell / Rent</option>
+                                <option value="buy">Looking to Buy</option>
+                                <option value="sell">Looking to Sell</option>
+                                <option value="rent">Looking to Rent</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Your Message" rows="4" aria-label="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Get Free Consultation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Celina<span>Property</span></h3>
+                    <p>Your trusted partner in luxury real estate with over 12 years of excellence in Kuala Lumpur and Selangor.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#properties">Properties</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +60 12-228 1248</li>
+                        <li><i class="fas fa-envelope"></i> celina@celinaproperty.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Kuala Lumpur, Malaysia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CelinaProperty. All rights reserved. | <a href="/sitemap.xml">Sitemap</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Bottom CTA -->
+    <div class="mobile-sticky-cta">
+        <a href="https://wa.me/60122281248" target="_blank" class="btn btn-whatsapp-sticky">
+            <i class="fab fa-whatsapp"></i> WhatsApp Celina
+        </a>
+    </div>
+
+    <!-- Success Message Modal -->
+    <div id="success-modal" class="modal">
+        <div class="modal-content">
+            <i class="fas fa-check-circle"></i>
+            <h2>Thank You!</h2>
+            <p>Your message has been sent successfully. Celina will contact you shortly.</p>
+            <button onclick="closeModal()" class="btn btn-primary">Close</button>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
